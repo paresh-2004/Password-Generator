@@ -61,7 +61,7 @@ function calStrength(){
     if(SymbolCheck.checked) hasSym = true;
 
     if(hasLower && hasUpper && (hasSym||hasNum) && passwordLength >= 8){
-        setIndicator("rgba(5, 246, 146, 1)")
+        setIndicator("rgba(17, 206, 127, 1)")
     }
 
     else if((hasLower || hasUpper) && (hasNum || hasSym) && (passwordLength >=6)){

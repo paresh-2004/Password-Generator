@@ -3,23 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
     <div class="container">
 
-        <h1>Password Generator</h1>
+        <h2 id="heading">Password Generator</h2>
 
         <div class="display_container">
             <input readonly placeholder="Password" class="display" data-passwordDisplay>
 
             <button class="copyButton">
-                <span data-copyMSG></span>
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="copy-icon" viewBox="0 0 24 24">
-                <path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zM19 5H8a2 2 0 0 0-2 2v16h13a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 18H8V7h11v16z"/>
-                </svg>
+                <img src="assets/copy.svg" alt="copy">
             </button>
-
         </div>
 
         <div class="input-container">
@@ -56,7 +53,7 @@
 
              <div class="strength-container">
                 <p>Strength</p>
-                <div id="indicator">-</div>
+                <div id="indicator"></div>
              </div>
 
              <!-- Generate Password -->

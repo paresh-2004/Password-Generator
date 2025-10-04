@@ -1,0 +1,192 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'League Spartan', sans-serif;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #9a9898, #f3e9fa, #fdfaff);
+}
+.container{
+    width: 340px;
+    height: 430px;
+    max-width: 100vh;
+    max-height: 100wh;
+    box-shadow: 0px 5px 10px;
+    border-radius: 4%;
+    padding: 20px;
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgba(50, 50, 50, 0.787);
+}
+
+#heading{
+    color: white;
+    text-align: center;
+
+}
+
+.display{
+    padding: 2px;
+}
+
+
+.display_container{
+   border-radius: 4%;
+   height: 10%;
+   display: flex;
+   border: 2px solid rgb(156, 156, 156);
+   gap:1%;
+}
+
+
+.copyButton{
+    margin: 5px;
+    cursor: pointer;
+    background: transparent;
+}
+.copyButton img{
+    height: 100%;
+    width: 100%;
+    color: #000;
+    background: transparent;
+    background-color: #9a9898;
+    
+}
+
+.input-container{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.length-container{
+    display: flex;
+    justify-content: space-between;
+    color: rgb(228, 228, 228);
+}
+
+[data-length]{
+    font-weight: 500;
+}
+
+/* Slider Container (optional) */
+.slider {
+  margin-top: 3%;
+  margin-bottom: 4%;
+  width: 100%;
+  height: 6px;
+  appearance: none;
+  background: linear-gradient(135deg, #9a9898, #f3e9fa, #fdfaff);
+  border-radius: 5px;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Track Styling */
+.slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 5px;
+  background: linear-gradient(135deg, #444, #9a9898);
+}
+.slider::-moz-range-track {
+  height: 6px;
+  border-radius: 5px;
+  background: linear-gradient(135deg, #444, #9a9898);
+}
+
+/* Thumb Styling */
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid #222;
+  box-shadow: 0 0 5px rgba(0,0,0,0.4);
+  margin-top: -6px; /* align with track */
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+.slider::-webkit-slider-thumb:hover {
+  border: #010101;
+}
+
+.slider::-moz-range-thumb {
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid #222;
+  box-shadow: 0 0 5px rgba(0,0,0,0.4);
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+.slider::-moz-range-thumb:hover {
+  background: #00ff33;
+}
+
+
+input[type = "checkbox"]{
+    appearance: none;
+    height: 20px;
+    width: 20px;
+    border: 2px solid rgb(73, 73, 73);
+    background-color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+input[type = "checkbox"]:checked::before {
+  content: '✔';
+  color: black;
+  height: 100%;
+  width: 100%;
+}
+
+label{
+    appearance: none;
+    font-size: large;
+    color: rgb(228, 228, 228)
+}
+
+.strength-container{
+    margin: 10px;
+    display: flex;
+    gap: 10rem;
+}
+
+.strength-container p{
+    color: rgb(226, 226, 226);
+    font-size: 18px;
+}
+
+#indicator{
+   height: 15px;
+   width: 15px;
+   box-shadow: 1px 1px 5px;
+   border-radius: 50%;
+}
+
+.generate-password{
+    padding: 5px;
+    border: 2px solid rgb(63, 63, 63);
+    background-color: #383801;
+    font-variant: small-caps;
+    font-size: medium;
+    border-radius: 5%;
+    color: white;
+    cursor: pointer;
+}
+.generate-password:hover{
+    box-shadow: 0px 1px 1px;
+}
+
